@@ -1,15 +1,15 @@
 {
-  "Accenture Song": 31,
-  "Autodesk": 3,
-  "Expedia": 1,
+  "Accenture Song": 32,
+  "Autodesk": 0,
+  "Expedia": 2,
   "Okta": 0,
   "Perficient": 0,
   "Qualtrics": 0,
-  "Remitly": 17,
+  "Remitly": 0,
   "ServiceNow": 0,
   "Smartsheet": 0,
-  "Thoughtworks": 12,
+  "Thoughtworks": 13,
   "Twilio": 0,
-  "Workday": 30,
-  "Zillow": 19
+  "Workday": 31,
+  "Zillow": 0
 }
